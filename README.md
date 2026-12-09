@@ -1,0 +1,25 @@
+# San Francisco Transportation Planning Lab
+
+Independent research prototype; not an official City or Caltrans product.
+
+## Run
+Download index.html and open in a browser with internet access. Leaflet and OpenStreetMap tiles are externally hosted. Alternatively serve the directory using `python -m http.server 8000`. GitHub Pages deployment is optional and has not been configured by this commit.
+
+## Workflow
+Select a hypothetical project or click the map. Enter project type, stage and optional dimensions. Review BART proximity, optionally load DataSF layers or import WGS84 GeoJSON, review relevant government sources, and export a JSON assessment or print.
+
+## Sources
+- OpenStreetMap contributors: https://www.openstreetmap.org/copyright
+- Approximate embedded BART station coordinates; validate against official station data before operational use.
+- DataSF Muni stops: https://data.sf.gov/d/i28k-bkz6
+- DataSF zoning: https://data.sf.gov/d/3i4a-hu95
+- SF Planning official resources are linked individually in the application, including zoning, general plan, TDM, transportation impact analysis and environmental review.
+
+## Methods and limitations
+BART and Muni screening uses straight-line geographic distances, not walking times. Zoning uses point-in-polygon including polygon holes; parcel boundaries and boundary ambiguity require separate review. Document selection is a manually curated project-type rule set, not full-text retrieval or legal interpretation. Project units and floor area are recorded but do not automatically determine thresholds. API requests are capped at 50,000 features, with no completeness guarantee. Live API connections and browser behavior have not been tested in the development environment. No data is fabricated to replace missing layers. No official compliance finding, cost estimate or ridership forecast is generated. Verify source currency, dataset coverage and applicable rules before use.
+
+## Next steps
+Add parcel identification, network walking accessibility, official document version and section metadata, validated applicability rules, and independent practitioner testing.
+
+## Version 0.3 — December 9, 2026
+Added point-based parcel lookup using https://services9.arcgis.com/0M1OTzpxaw9V41Ix/ArcGIS/rest/services/Parcels_SF/FeatureServer/0, candidate parcel geometry and identifiers, preliminary TDM threshold flags from https://sfplanning.org/resource/transportation-demand-management-faqs and https://sfplanning.org/resource/tdm-supplemental, and an agency/data-gap checklist in the report. These flags are not binding applicability findings; exemptions, project definitions, and other conditions require manual verification. Live services have not been browser-tested. JavaScript syntax was checked. GitHub Pages must be enabled by a repository administrator; no Pages settings were changed.
