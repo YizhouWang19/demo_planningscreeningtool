@@ -28,3 +28,6 @@ Added point-based parcel lookup using https://services9.arcgis.com/0M1OTzpxaw9V4
 - `index.html`: research introduction and methodology landing page.
 - `demo.html`: interactive screening application.
 - [Project website](https://yizhouwang19.github.io/demo_planningscreeningtool/) (requires GitHub Pages deployment).
+
+## Version 0.4 — impact-first assessment
+The default hypothetical project is 120 new homes in the Mission District. Selecting the Downtown or Balboa Park presets also changes the project inputs. The assessment now separates potential transportation impacts, possible development restrictions, prioritized document review and outstanding agency coordination. Impact descriptions are qualitative, not modeled changes in trips or VMT. The existing GIS functions remain available. JSON export includes the new assessment sections. JavaScript syntax checked; live browser and service testing remain outstanding.
