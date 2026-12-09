@@ -3,7 +3,7 @@
 Independent research prototype; not an official City or Caltrans product.
 
 ## Run
-Download index.html and open in a browser with internet access. Leaflet and OpenStreetMap tiles are externally hosted. Alternatively serve the directory using `python -m http.server 8000`. GitHub Pages deployment is optional and has not been configured by this commit.
+Download demo.html and open in a browser with internet access. Leaflet and OpenStreetMap tiles are externally hosted. Alternatively serve the directory using `python -m http.server 8000`. GitHub Pages deployment is optional and has not been configured by this commit.
 
 ## Workflow
 Select a hypothetical project or click the map. Enter project type, stage and optional dimensions. Review BART proximity, optionally load DataSF layers or import WGS84 GeoJSON, review relevant government sources, and export a JSON assessment or print.
@@ -23,3 +23,8 @@ Add parcel identification, network walking accessibility, official document vers
 
 ## Version 0.3 — December 9, 2026
 Added point-based parcel lookup using https://services9.arcgis.com/0M1OTzpxaw9V41Ix/ArcGIS/rest/services/Parcels_SF/FeatureServer/0, candidate parcel geometry and identifiers, preliminary TDM threshold flags from https://sfplanning.org/resource/transportation-demand-management-faqs and https://sfplanning.org/resource/tdm-supplemental, and an agency/data-gap checklist in the report. These flags are not binding applicability findings; exemptions, project definitions, and other conditions require manual verification. Live services have not been browser-tested. JavaScript syntax was checked. GitHub Pages must be enabled by a repository administrator; no Pages settings were changed.
+
+## Website structure
+- `index.html`: research introduction and methodology landing page.
+- `demo.html`: interactive screening application.
+- [Project website](https://yizhouwang19.github.io/demo_planningscreeningtool/) (requires GitHub Pages deployment).
