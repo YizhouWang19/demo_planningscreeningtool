@@ -37,3 +37,6 @@ Main assessment displays only triggered topics; unassessed and unmatched topics 
 
 ## Version 0.6 — Apple-inspired interface
 Redesigned the introduction and screening pages with system typography, neutral surfaces, restrained blue actions, subtle shadows, translucent sticky navigation, responsive layout, press feedback, focus outlines, safe-area padding and reduced-motion/transparency preferences. Based on [Emil Kowalski's design skills](https://github.com/emilkowalski/skills), particularly Apple Design, Design Engineering and Mobile Native. No new runtime framework or animation package is required. Existing screening rules and source locators are preserved. JavaScript syntax checked; visual browser, real-device and external-service testing remain outstanding.
+
+## Version 0.7 — editorial map-first visual identity
+Site / Screening uses an ivory and forest-green palette, compact map controls, numbered editorial sections, system typography and monospaced annotations. The map marker can be dragged to update the selected site. Existing conditional screening logic and source references remain intact. Design references: Replica, Cargo and Emil Kowalski's design skills. JavaScript syntax checked; browser rendering, deployment and device testing are not verified.
