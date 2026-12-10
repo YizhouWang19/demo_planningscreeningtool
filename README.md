@@ -1,8 +1,8 @@
 # Site / Screening — San Francisco Transportation Planning Lab
 
-**[Launch the latest interactive demo (v0.13)](https://yizhouwang19.github.io/demo_planningscreeningtool/demo.html?v=0.13)** · [Project introduction](https://yizhouwang19.github.io/demo_planningscreeningtool/)
+**[Launch the latest interactive demo (v0.14)](https://yizhouwang19.github.io/demo_planningscreeningtool/demo.html?v=0.14)** · [Project introduction](https://yizhouwang19.github.io/demo_planningscreeningtool/)
 
-Current release: **0.13 — refined map controls and stronger accessibility fills**. Choose Liberty (default), Bright, Positron, Dark, Fiord, light or standard OpenStreetMap, or overlays only. OpenFreeMap vector styles use MapLibre GL Leaflet and require no API key. OpenStreetMap remains the fallback; external services and WebGL availability may affect rendering.
+Current release: **0.14 — visible basemap gallery and stroke-free project marker**. Choose Liberty (default), Bright, Positron, Dark, Fiord, light or standard OpenStreetMap, or overlays only. OpenFreeMap vector styles use MapLibre GL Leaflet and require no API key. OpenStreetMap remains the fallback; external services and WebGL availability may affect rendering.
 
 Independent research prototype; not an official City or Caltrans product.
 
@@ -62,3 +62,6 @@ Added key-free OpenFreeMap Liberty, Bright, Positron, Dark and Fiord styles via 
 
 ## Version 0.13 — refined map controls
 Increased opacity of walking, dissolved transit proximity and screening radius fills. Replaced the stock marker with a draggable terracotta SVG marker. Replaced Leaflet's stock layer menu with a grouped, keyboard-accessible popover with semantic map swatches, switches, active-layer count and reduced-motion support. Basemap selection remains above the map. Transit coverage is still a dissolved proximity union; overlapping walking buffers darken through compositing, but transit overlap counts are not modeled by this release. No credentials added. JavaScript syntax checked; browser rendering and Pages deployment remain unverified.
+
+## Version 0.14 — basemap gallery
+Added a persistent basemap selection panel with schematic color thumbnails, native dropdown, and synchronized selected-style indicators. The project pin remains draggable and now uses a solid terracotta silhouette and dark center without a white stroke. Syntax checked; live browser rendering and deployment remain unverified.
