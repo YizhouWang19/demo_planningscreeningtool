@@ -1,9 +1,13 @@
-# San Francisco Transportation Planning Lab
+# Site / Screening — San Francisco Transportation Planning Lab
+
+**[Launch the latest interactive demo (v0.12)](https://yizhouwang19.github.io/demo_planningscreeningtool/demo.html?v=0.12)** · [Project introduction](https://yizhouwang19.github.io/demo_planningscreeningtool/)
+
+Current release: **0.12 — selectable vector basemaps**. Choose Liberty (default), Bright, Positron, Dark, Fiord, light or standard OpenStreetMap, or overlays only. OpenFreeMap vector styles use MapLibre GL Leaflet and require no API key. OpenStreetMap remains the fallback; external services and WebGL availability may affect rendering.
 
 Independent research prototype; not an official City or Caltrans product.
 
 ## Run
-Download demo.html and open in a browser with internet access. Leaflet and OpenStreetMap tiles are externally hosted. Alternatively serve the directory using `python -m http.server 8000`. GitHub Pages deployment is optional and has not been configured by this commit.
+Download demo.html and open in a browser with internet access. Leaflet and OpenStreetMap tiles are externally hosted. Alternatively serve the directory using `python -m http.server 8000`. The public Pages links above are the intended deployment URLs; deployment was not independently verified for this release.
 
 ## Workflow
 Select a hypothetical project or click the map. Enter project type, stage and optional dimensions. Review BART proximity, optionally load DataSF layers or import WGS84 GeoJSON, review relevant government sources, and export a JSON assessment or print.
@@ -16,7 +20,7 @@ Select a hypothetical project or click the map. Enter project type, stage and op
 - SF Planning official resources are linked individually in the application, including zoning, general plan, TDM, transportation impact analysis and environmental review.
 
 ## Methods and limitations
-BART and Muni screening uses straight-line geographic distances, not walking times. Zoning uses point-in-polygon including polygon holes; parcel boundaries and boundary ambiguity require separate review. Document selection is a manually curated project-type rule set, not full-text retrieval or legal interpretation. Project units and floor area are recorded but do not automatically determine thresholds. API requests are capped at 50,000 features, with no completeness guarantee. Live API connections and browser behavior have not been tested in the development environment. No data is fabricated to replace missing layers. No official compliance finding, cost estimate or ridership forecast is generated. Verify source currency, dataset coverage and applicable rules before use.
+BART and Muni screening uses straight-line geographic distances, not walking times. Zoning uses point-in-polygon including polygon holes; parcel boundaries and boundary ambiguity require separate review. Document selection is a manually curated project-type rule set, not full-text retrieval or legal interpretation. Selected project dimensions are screened using limited preliminary TDM thresholds; applicability and exemptions require official verification. API requests are capped at 50,000 features, with no completeness guarantee. Live API connections and browser behavior have not been tested in the development environment. No data is fabricated to replace missing layers. No official compliance finding, cost estimate or ridership forecast is generated. Verify source currency, dataset coverage and applicable rules before use.
 
 ## Next steps
 Add parcel identification, network walking accessibility, official document version and section metadata, validated applicability rules, and independent practitioner testing.
@@ -52,3 +56,6 @@ Turf 7.2.0 unions 400 m geodesic buffers around up to 250 unique nearby transit 
 
 ## Version 0.10 — readable transit cartography
 Pale sage dissolved transit coverage, neutral optional zoning, stroke-free teal Muni stop dots, dark blue BART markers, and orange selected/hovered parcel outlines. Separate map panes keep routes and nodes above coverage. Muni route geometries are requested from DataSF 9exe-acju and BART line geometries from Oakland GIS Transit_Layers_AGOL FeatureServer/2. Route data currency, live service responses and browser rendering are not independently verified. Parcel hover queries are debounced and canceled on pointer movement, enabled at zoom 16 or closer; selected parcel and hover overlays are separately toggleable. No credentials added. Syntax checked.
+
+## Version 0.12 — basemap selection
+Added key-free OpenFreeMap Liberty, Bright, Positron, Dark and Fiord styles via MapLibre GL Leaflet. Raster OpenStreetMap options and overlays-only mode remain available. A dedicated basemap selector preserves screening inputs and analytical layers; a startup timeout attempts raster fallback if vector loading fails. Dark-style overlay contrast is adjusted via map pane styling. Sources: https://openfreemap.org/quick_start/ and https://github.com/maplibre/maplibre-gl-leaflet . No credentials added. JavaScript syntax checked; WebGL rendering, CDN loading and live Pages deployment remain unverified.
