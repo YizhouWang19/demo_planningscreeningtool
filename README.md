@@ -1,8 +1,8 @@
 # Site / Screening — San Francisco Transportation Planning Lab
 
-**[Launch the latest interactive demo (v0.12)](https://yizhouwang19.github.io/demo_planningscreeningtool/demo.html?v=0.12)** · [Project introduction](https://yizhouwang19.github.io/demo_planningscreeningtool/)
+**[Launch the latest interactive demo (v0.13)](https://yizhouwang19.github.io/demo_planningscreeningtool/demo.html?v=0.13)** · [Project introduction](https://yizhouwang19.github.io/demo_planningscreeningtool/)
 
-Current release: **0.12 — selectable vector basemaps**. Choose Liberty (default), Bright, Positron, Dark, Fiord, light or standard OpenStreetMap, or overlays only. OpenFreeMap vector styles use MapLibre GL Leaflet and require no API key. OpenStreetMap remains the fallback; external services and WebGL availability may affect rendering.
+Current release: **0.13 — refined map controls and stronger accessibility fills**. Choose Liberty (default), Bright, Positron, Dark, Fiord, light or standard OpenStreetMap, or overlays only. OpenFreeMap vector styles use MapLibre GL Leaflet and require no API key. OpenStreetMap remains the fallback; external services and WebGL availability may affect rendering.
 
 Independent research prototype; not an official City or Caltrans product.
 
@@ -59,3 +59,6 @@ Pale sage dissolved transit coverage, neutral optional zoning, stroke-free teal 
 
 ## Version 0.12 — basemap selection
 Added key-free OpenFreeMap Liberty, Bright, Positron, Dark and Fiord styles via MapLibre GL Leaflet. Raster OpenStreetMap options and overlays-only mode remain available. A dedicated basemap selector preserves screening inputs and analytical layers; a startup timeout attempts raster fallback if vector loading fails. Dark-style overlay contrast is adjusted via map pane styling. Sources: https://openfreemap.org/quick_start/ and https://github.com/maplibre/maplibre-gl-leaflet . No credentials added. JavaScript syntax checked; WebGL rendering, CDN loading and live Pages deployment remain unverified.
+
+## Version 0.13 — refined map controls
+Increased opacity of walking, dissolved transit proximity and screening radius fills. Replaced the stock marker with a draggable terracotta SVG marker. Replaced Leaflet's stock layer menu with a grouped, keyboard-accessible popover with semantic map swatches, switches, active-layer count and reduced-motion support. Basemap selection remains above the map. Transit coverage is still a dissolved proximity union; overlapping walking buffers darken through compositing, but transit overlap counts are not modeled by this release. No credentials added. JavaScript syntax checked; browser rendering and Pages deployment remain unverified.
